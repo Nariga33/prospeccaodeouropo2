@@ -30,8 +30,8 @@ export function Arcs({ className = "" }: { className?: string }) {
         </radialGradient>
       </defs>
       <circle className="po2-arc po2-arc-glow" cx="1560" cy="420" r="560" fill="url(#po2-glow)" />
-      <circle className="po2-arc po2-arc-1" cx="1370" cy="590" r="430" stroke="url(#po2-arc-a)" strokeWidth="2" />
-      <circle className="po2-arc po2-arc-2" cx="1570" cy="885" r="392" stroke="url(#po2-arc-a)" strokeWidth="2" />
+      <circle className="po2-arc po2-arc-1" cx="1370" cy="590" r="430" stroke="url(#po2-arc-a)" strokeWidth="2.5" />
+      <circle className="po2-arc po2-arc-2" cx="1570" cy="885" r="392" stroke="url(#po2-arc-a)" strokeWidth="2.5" />
     </svg>
     </>
   );
