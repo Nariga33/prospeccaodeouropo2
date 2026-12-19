@@ -20,11 +20,11 @@ import { Route as MateriaisRouteImport } from './routes/materiais'
 import { Route as InsideSalesRouteImport } from './routes/inside-sales'
 import { Route as EventosRouteImport } from './routes/eventos'
 import { Route as DiagnosticoRouteImport } from './routes/diagnostico'
-import { Route as ConsultoriaComercialRouteImport } from './routes/consultoria-comercial'
 import { Route as CloserRouteImport } from './routes/closer'
 import { Route as CasesRouteImport } from './routes/cases'
 import { Route as BdrRouteImport } from './routes/bdr'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as AssessoriaComercialRouteImport } from './routes/assessoria-comercial'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApiPublicPlaybookPdfRouteImport } from './routes/api/public/playbook-pdf'
@@ -89,11 +89,6 @@ const DiagnosticoRoute = DiagnosticoRouteImport.update({
   path: '/diagnostico',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ConsultoriaComercialRoute = ConsultoriaComercialRouteImport.update({
-  id: '/consultoria-comercial',
-  path: '/consultoria-comercial',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const CloserRoute = CloserRouteImport.update({
   id: '/closer',
   path: '/closer',
@@ -112,6 +107,11 @@ const BdrRoute = BdrRouteImport.update({
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AssessoriaComercialRoute = AssessoriaComercialRouteImport.update({
+  id: '/assessoria-comercial',
+  path: '/assessoria-comercial',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
@@ -160,11 +160,11 @@ const ApiPublicCertificateTokenRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/assessoria-comercial': typeof AssessoriaComercialRoute
   '/auth': typeof AuthRoute
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
-  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -185,11 +185,11 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/assessoria-comercial': typeof AssessoriaComercialRoute
   '/auth': typeof AuthRoute
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
-  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -212,11 +212,11 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
+  '/assessoria-comercial': typeof AssessoriaComercialRoute
   '/auth': typeof AuthRoute
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
-  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -239,11 +239,11 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/assessoria-comercial'
     | '/auth'
     | '/bdr'
     | '/cases'
     | '/closer'
-    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -264,11 +264,11 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/assessoria-comercial'
     | '/auth'
     | '/bdr'
     | '/cases'
     | '/closer'
-    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -290,11 +290,11 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/_authenticated'
+    | '/assessoria-comercial'
     | '/auth'
     | '/bdr'
     | '/cases'
     | '/closer'
-    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -317,11 +317,11 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
+  AssessoriaComercialRoute: typeof AssessoriaComercialRoute
   AuthRoute: typeof AuthRoute
   BdrRoute: typeof BdrRoute
   CasesRoute: typeof CasesRoute
   CloserRoute: typeof CloserRoute
-  ConsultoriaComercialRoute: typeof ConsultoriaComercialRoute
   DiagnosticoRoute: typeof DiagnosticoRoute
   EventosRoute: typeof EventosRoute
   InsideSalesRoute: typeof InsideSalesRoute
@@ -417,13 +417,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DiagnosticoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/consultoria-comercial': {
-      id: '/consultoria-comercial'
-      path: '/consultoria-comercial'
-      fullPath: '/consultoria-comercial'
-      preLoaderRoute: typeof ConsultoriaComercialRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/closer': {
       id: '/closer'
       path: '/closer'
@@ -450,6 +443,13 @@ declare module '@tanstack/react-router' {
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/assessoria-comercial': {
+      id: '/assessoria-comercial'
+      path: '/assessoria-comercial'
+      fullPath: '/assessoria-comercial'
+      preLoaderRoute: typeof AssessoriaComercialRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated': {
@@ -529,11 +529,11 @@ const AuthenticatedRouteRouteWithChildren =
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
+  AssessoriaComercialRoute: AssessoriaComercialRoute,
   AuthRoute: AuthRoute,
   BdrRoute: BdrRoute,
   CasesRoute: CasesRoute,
   CloserRoute: CloserRoute,
-  ConsultoriaComercialRoute: ConsultoriaComercialRoute,
   DiagnosticoRoute: DiagnosticoRoute,
   EventosRoute: EventosRoute,
   InsideSalesRoute: InsideSalesRoute,

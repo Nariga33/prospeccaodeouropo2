@@ -36,8 +36,8 @@ export function Footer() {
             <Link to="/cases" className="transition-colors hover:text-gold">
               Cases
             </Link>
-            <Link to="/consultoria-comercial" className="transition-colors hover:text-gold">
-              Consultoria comercial
+            <Link to="/assessoria-comercial" className="transition-colors hover:text-gold">
+              Assessoria comercial
             </Link>
           </div>
 

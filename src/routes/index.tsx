@@ -11,18 +11,18 @@ import { CtaFinal, CtaOxigenio, ComoHome, PraQuemHome, QuemVendeHome, SolucaoHom
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PO2: Consultoria Comercial e Prospecção B2B | Porto Alegre" },
+      { title: "PO2: Assessoria Comercial e Prospecção B2B | Porto Alegre" },
       {
         name: "description",
         content:
-          "Consultoria e assessoria comercial B2B: a PO2 estrutura e acelera seu comercial com lista, qualificação, prospecção e fechamento. Fale com o time.",
+          "Assessoria comercial B2B: a PO2 estrutura seu comercial com montagem de lista, pitch, prospecção, qualificação e fechamento. Fale com o time.",
       },
       {
         name: "keywords",
         content:
-          "consultoria comercial, assessoria comercial, consultoria de vendas, assessoria de vendas, terceirização do time comercial, terceirizar time comercial, prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, BPO comercial, outbound B2B, prospecção ativa, assessoria comercial, BDR, SDR, inside sales, closer",
+          "assessoria comercial, assessoria de vendas, consultoria comercial, montagem de lista de prospecção, pitch de vendas, terceirização do time comercial, terceirizar time comercial, prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, BPO comercial, outbound B2B, prospecção ativa, assessoria comercial, BDR, SDR, inside sales, closer",
       },
-      { property: "og:title", content: "PO2: Consultoria Comercial e Prospecção B2B | Porto Alegre" },
+      { property: "og:title", content: "PO2: Assessoria Comercial e Prospecção B2B | Porto Alegre" },
       { property: "og:description", content: "A PO2 estrutura e acelera áreas comerciais B2B com processos, tecnologia e mentoria: lista, ICP, BDR, SDR e closer. Fale com o time e gere mais oportunidades." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://pulsepo2.com/" },
