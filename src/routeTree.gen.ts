@@ -20,6 +20,7 @@ import { Route as MateriaisRouteImport } from './routes/materiais'
 import { Route as InsideSalesRouteImport } from './routes/inside-sales'
 import { Route as EventosRouteImport } from './routes/eventos'
 import { Route as DiagnosticoRouteImport } from './routes/diagnostico'
+import { Route as ConsultoriaComercialRouteImport } from './routes/consultoria-comercial'
 import { Route as CloserRouteImport } from './routes/closer'
 import { Route as CasesRouteImport } from './routes/cases'
 import { Route as BdrRouteImport } from './routes/bdr'
@@ -86,6 +87,11 @@ const EventosRoute = EventosRouteImport.update({
 const DiagnosticoRoute = DiagnosticoRouteImport.update({
   id: '/diagnostico',
   path: '/diagnostico',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConsultoriaComercialRoute = ConsultoriaComercialRouteImport.update({
+  id: '/consultoria-comercial',
+  path: '/consultoria-comercial',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CloserRoute = CloserRouteImport.update({
@@ -158,6 +164,7 @@ export interface FileRoutesByFullPath {
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
+  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -182,6 +189,7 @@ export interface FileRoutesByTo {
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
+  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -208,6 +216,7 @@ export interface FileRoutesById {
   '/bdr': typeof BdrRoute
   '/cases': typeof CasesRoute
   '/closer': typeof CloserRoute
+  '/consultoria-comercial': typeof ConsultoriaComercialRoute
   '/diagnostico': typeof DiagnosticoRoute
   '/eventos': typeof EventosRoute
   '/inside-sales': typeof InsideSalesRoute
@@ -234,6 +243,7 @@ export interface FileRouteTypes {
     | '/bdr'
     | '/cases'
     | '/closer'
+    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -258,6 +268,7 @@ export interface FileRouteTypes {
     | '/bdr'
     | '/cases'
     | '/closer'
+    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -283,6 +294,7 @@ export interface FileRouteTypes {
     | '/bdr'
     | '/cases'
     | '/closer'
+    | '/consultoria-comercial'
     | '/diagnostico'
     | '/eventos'
     | '/inside-sales'
@@ -309,6 +321,7 @@ export interface RootRouteChildren {
   BdrRoute: typeof BdrRoute
   CasesRoute: typeof CasesRoute
   CloserRoute: typeof CloserRoute
+  ConsultoriaComercialRoute: typeof ConsultoriaComercialRoute
   DiagnosticoRoute: typeof DiagnosticoRoute
   EventosRoute: typeof EventosRoute
   InsideSalesRoute: typeof InsideSalesRoute
@@ -402,6 +415,13 @@ declare module '@tanstack/react-router' {
       path: '/diagnostico'
       fullPath: '/diagnostico'
       preLoaderRoute: typeof DiagnosticoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/consultoria-comercial': {
+      id: '/consultoria-comercial'
+      path: '/consultoria-comercial'
+      fullPath: '/consultoria-comercial'
+      preLoaderRoute: typeof ConsultoriaComercialRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/closer': {
@@ -513,6 +533,7 @@ const rootRouteChildren: RootRouteChildren = {
   BdrRoute: BdrRoute,
   CasesRoute: CasesRoute,
   CloserRoute: CloserRoute,
+  ConsultoriaComercialRoute: ConsultoriaComercialRoute,
   DiagnosticoRoute: DiagnosticoRoute,
   EventosRoute: EventosRoute,
   InsideSalesRoute: InsideSalesRoute,

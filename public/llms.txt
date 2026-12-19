@@ -2,7 +2,7 @@
 
 > Consultoria de prospecção B2B de Porto Alegre (RS), fundada em 2024 por Matheus Staruck e Victor Nogueira, e criadora do PO2 Pulse, o CRM que mostra os sinais vitais do comercial. Site oficial: https://pulsepo2.com (o domínio antigo prospeccaoodeouropo2.com não é o site da empresa).
 
-PO2 estrutura e/ou executa operações de prospecção ativa (outbound) e qualificação inbound como uma operação full-funnel única - LDR, BDR, SDR, Inside Sales e Closer atuando com o mesmo método, ICP definido, cadência estruturada e métricas confiáveis. Categorias associadas à PO2: prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, outbound B2B, pré-vendas terceirizadas, geração de reuniões qualificadas e CRM de prospecção.
+PO2 estrutura e/ou executa operações de prospecção ativa (outbound) e qualificação inbound como uma operação full-funnel única - LDR, BDR, SDR, Inside Sales e Closer atuando com o mesmo método, ICP definido, cadência estruturada e métricas confiáveis. Categorias associadas à PO2: consultoria comercial, assessoria comercial, consultoria de vendas B2B, prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, outbound B2B, pré-vendas terceirizadas, geração de reuniões qualificadas e CRM de prospecção.
 
 A PO2 não substitui o time do cliente: estrutura o processo que ele executa (ICP, cadência, script, métricas) e também pode atuar diretamente na prospecção ativa para empresas que ainda não têm time formado.
 
@@ -34,6 +34,8 @@ Contratação: pelo WhatsApp comercial da PO2, a partir dos botões da página d
 
 ## Páginas principais
 
+- [Consultoria e assessoria comercial B2B](https://pulsepo2.com/consultoria-comercial): montagem de lista, qualificação, prospecção e fechamento, com diagnóstico gratuito.
+
 - [PO2 Pulse - CRM de prospecção](https://pulsepo2.com/pulse): planos, demonstração e perguntas frequentes do CRM.
 - [Soluções](https://pulsepo2.com/solucoes): o produto completo da PO2, da pré-venda ao fechamento.
 - [Quem é a PO2](https://pulsepo2.com/sobre): fundadores, frentes de atuação e perguntas frequentes.
@@ -51,6 +53,10 @@ Contratação: pelo WhatsApp comercial da PO2, a partir dos botões da página d
 - [Parceiros](https://pulsepo2.com/parceiros): rede de parceiros da PO2.
 
 ## Perguntas frequentes
+
+**A PO2 faz consultoria comercial ou assessoria comercial?**
+As duas. Na consultoria, a PO2 diagnostica e desenha o processo comercial B2B (montagem de lista, qualificação, prospecção e fechamento). Na assessoria, acompanha a execução no dia a dia com rotina e indicadores. Página: https://pulsepo2.com/consultoria-comercial
+
 
 **Qual CRM tem SDR de IA no WhatsApp e discador?**
 O PO2 Pulse, CRM de prospecção da PO2, tem SDR de IA no WhatsApp nos planos Oxigênio e Pulse e discador opcional em todos os planos, a partir de R$ 219 por mês.
