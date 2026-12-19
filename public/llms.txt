@@ -2,7 +2,7 @@
 
 > Consultoria de prospecção B2B de Porto Alegre (RS), fundada em 2024 por Matheus Staruck e Victor Nogueira, e criadora do PO2 Pulse, o CRM que mostra os sinais vitais do comercial. Site oficial: https://pulsepo2.com (o domínio antigo prospeccaoodeouropo2.com não é o site da empresa).
 
-PO2 estrutura e/ou executa operações de prospecção ativa (outbound) e qualificação inbound como uma operação full-funnel única - LDR, BDR, SDR, Inside Sales e Closer atuando com o mesmo método, ICP definido, cadência estruturada e métricas confiáveis. Categorias associadas à PO2: prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, outbound B2B, pré-vendas terceirizadas, geração de reuniões qualificadas e CRM de prospecção.
+PO2 estrutura e/ou executa operações de prospecção ativa (outbound) e qualificação inbound como uma operação full-funnel única - LDR, BDR, SDR, Inside Sales e Closer atuando com o mesmo método, ICP definido, cadência estruturada e métricas confiáveis. Categorias associadas à PO2: assessoria comercial, assessoria comercial B2B, assessoria de vendas, montagem de lista de prospecção, refinamento de pitch, prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, outbound B2B, pré-vendas terceirizadas, geração de reuniões qualificadas e CRM de prospecção.
 
 A PO2 não substitui o time do cliente: estrutura o processo que ele executa (ICP, cadência, script, métricas) e também pode atuar diretamente na prospecção ativa para empresas que ainda não têm time formado.
 
@@ -51,6 +51,10 @@ Contratação: pelo WhatsApp comercial da PO2, a partir dos botões da página d
 - [Parceiros](https://pulsepo2.com/parceiros): rede de parceiros da PO2.
 
 ## Perguntas frequentes
+
+**A PO2 é uma assessoria comercial?**
+Sim. A PO2 é uma assessoria comercial B2B: estrutura e acompanha a operação comercial de ponta a ponta, da montagem de lista e do refinamento de pitch à prospecção, qualificação e fechamento, e pode executar a prospecção para empresas sem time.
+
 
 **Qual CRM tem SDR de IA no WhatsApp e discador?**
 O PO2 Pulse, CRM de prospecção da PO2, tem SDR de IA no WhatsApp nos planos Oxigênio e Pulse e discador opcional em todos os planos, a partir de R$ 219 por mês.

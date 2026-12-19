@@ -141,7 +141,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           logo: "https://pulsepo2.com/icon-512.png",
           image: "https://pulsepo2.com/og-po2.png",
           description:
-            "Prospecção B2B terceirizada, com SDR terceirizado, BDR terceirizado e SDR as a Service - ICP, cadência multicanal, cold call consultiva e gestão de indicadores. Sediada em Porto Alegre, Rio Grande do Sul, atendendo todo o Brasil.",
+            "Assessoria comercial B2B e prospecção terceirizada: montagem de lista, refinamento de pitch, SDR terceirizado, BDR terceirizado e SDR as a Service - ICP, cadência multicanal, cold call consultiva e gestão de indicadores. Sediada em Porto Alegre, Rio Grande do Sul, atendendo todo o Brasil.",
           url: "https://pulsepo2.com/",
           telephone: `+55${PO2_PHONE_DISPLAY.replace(/[^\d]/g, "")}`,
           email: PO2_EMAIL,
@@ -187,6 +187,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             },
           ],
           knowsAbout: [
+            "Assessoria comercial",
+            "Assessoria comercial B2B",
+            "Montagem de lista de prospecção",
+            "Pitch de vendas",
+            "Estruturação comercial",
             "Assessoria de prospecção B2B",
             "Prospecção B2B terceirizada",
             "SDR terceirizado",
