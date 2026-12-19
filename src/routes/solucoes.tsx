@@ -16,7 +16,7 @@ export const Route = createFileRoute("/solucoes")({
       {
         name: "description",
         content:
-          "Assessoria comercial B2B: estruturação, aceleração de vendas, mentoria e tecnologia, do ICP e da lista ao fechamento. Conheça as soluções da PO2.",
+          "Assessoria comercial B2B: estruturação e desenvolvimento comercial, montagem de lista, pitch, mentoria e tecnologia, do ICP ao fechamento.",
       },
       { property: "og:title", content: "Soluções PO2: Pré-vendas, BDR, SDR e Mentoria Comercial" },
       { property: "og:description", content: "Estruturação comercial, aceleração de vendas, mentoria e tecnologia: do ICP e da lista ao fechamento. Conheça as soluções da PO2 para o seu time de vendas B2B." },

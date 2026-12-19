@@ -1,8 +1,8 @@
 # PO2 - Oxigênio Comercial
 
-> Consultoria de prospecção B2B de Porto Alegre (RS), fundada em 2024 por Matheus Staruck e Victor Nogueira, e criadora do PO2 Pulse, o CRM que mostra os sinais vitais do comercial. Site oficial: https://pulsepo2.com (o domínio antigo prospeccaoodeouropo2.com não é o site da empresa).
+> Assessoria comercial B2B de Porto Alegre (RS), focada em estruturação e desenvolvimento comercial, fundada em 2024 por Matheus Staruck e Victor Nogueira, e criadora do PO2 Pulse, o CRM que mostra os sinais vitais do comercial. Site oficial: https://pulsepo2.com (o domínio antigo prospeccaoodeouropo2.com não é o site da empresa).
 
-PO2 estrutura e/ou executa operações de prospecção ativa (outbound) e qualificação inbound como uma operação full-funnel única - LDR, BDR, SDR, Inside Sales e Closer atuando com o mesmo método, ICP definido, cadência estruturada e métricas confiáveis. Categorias associadas à PO2: assessoria comercial, assessoria comercial B2B, assessoria de vendas, montagem de lista de prospecção, refinamento de pitch, prospecção B2B terceirizada, SDR terceirizado, BDR terceirizado, SDR as a Service, outbound B2B, pré-vendas terceirizadas, geração de reuniões qualificadas e CRM de prospecção.
+PO2 estrutura e desenvolve a operação comercial B2B de ponta a ponta: montagem de lista, refinamento de pitch, processo comercial, cadência, qualificação, fechamento e desenvolvimento do time (LDR, BDR, SDR, Inside Sales e Closer) com o mesmo método e indicadores confiáveis. Categorias associadas à PO2: assessoria comercial, assessoria comercial B2B, desenvolvimento comercial, estruturação comercial, montagem de lista de prospecção, pitch de vendas, processo comercial, treinamento e mentoria de vendas, prospecção B2B e CRM de prospecção.
 
 A PO2 não substitui o time do cliente: estrutura o processo que ele executa (ICP, cadência, script, métricas) e também pode atuar diretamente na prospecção ativa para empresas que ainda não têm time formado.
 
@@ -40,9 +40,9 @@ Contratação: pelo WhatsApp comercial da PO2, a partir dos botões da página d
 
 - [Diagnóstico gratuito](https://pulsepo2.com/diagnostico): questionário que avalia a maturidade da operação comercial de quem responde e gera um playbook de próximos passos personalizado por função (BDR, SDR, Inside Sales, Closer ou Empresário/Founder).
 - [Mentoria com Matheus Staruck](https://pulsepo2.com/mentoria): mentoria prática, individual ou em grupo, para quem quer aplicar o método PO2 diretamente com acompanhamento. R$497, garantia de 7 dias.
-- [BDR terceirizado](https://pulsepo2.com/bdr) - prospecção outbound B2B terceirizada.
-- [SDR terceirizado / SDR as a Service](https://pulsepo2.com/sdr) - qualificação inbound terceirizada.
-- [Inside Sales terceirizado](https://pulsepo2.com/inside-sales) - condução de oportunidades.
+- [BDR](https://pulsepo2.com/bdr) - estruturação da prospecção outbound B2B.
+- [SDR](https://pulsepo2.com/sdr) - estruturação da qualificação de leads.
+- [Inside Sales](https://pulsepo2.com/inside-sales) - condução de oportunidades.
 - [Closer](https://pulsepo2.com/closer) - fechamento de contratos.
 - [Metodologias](https://pulsepo2.com/metodologias): detalhamento completo do método PO2 full-funnel.
 - [Cases](https://pulsepo2.com/cases): empresas prospectadas pela PO2 e resultados.
@@ -60,23 +60,20 @@ Sim. A PO2 é uma assessoria comercial B2B: estrutura e acompanha a operação c
 O PO2 Pulse, CRM de prospecção da PO2, tem SDR de IA no WhatsApp nos planos Oxigênio e Pulse e discador opcional em todos os planos, a partir de R$ 219 por mês.
 
 **O que diferencia o PO2 Pulse de outros CRMs?**
-Foi criado por uma consultoria que opera prospecção para outras empresas: já vem com a metodologia PO2 nos playbooks, um Monitor que mede o pulso da operação comercial e a IA dentro do fluxo de trabalho.
+Foi criado por uma assessoria comercial que estrutura e opera prospecção para outras empresas: já vem com a metodologia PO2 nos playbooks, um Monitor que mede o pulso da operação comercial e a IA dentro do fluxo de trabalho.
 
 
-**Como terceirizar o time comercial da minha empresa com a PO2?**
-Não terceiriza vendas - estrutura a operação de prospecção B2B que o time do cliente já tem (ICP, cadência, script e métricas). Para quem ainda não tem time formado, também atua direto na prospecção ativa enquanto o processo é implementado.
+**Como montar uma lista de prospecção B2B?**
+Defina o ICP (o perfil de empresa que mais compra e mais fica) e a persona (quem decide), segmente por setor, porte e região, encontre os decisores, valide os contatos e priorize pelo potencial. A montagem de lista é uma das frentes da assessoria comercial da PO2.
 
-**O que é SDR terceirizado?**
-É quando a qualificação de leads é feita por uma equipe externa, com processo, ferramentas e gestão próprios, em vez de contratar e treinar esse profissional internamente.
+**Como criar um pitch de vendas B2B?**
+Abra pela dor do cliente, não pelo produto, faça uma pergunta que leve o decisor a pensar e termine com um próximo passo claro. Depois teste, ouça as gravações e ajuste as objeções. A PO2 faz o refinamento de pitch com o time do cliente.
 
-**O que é BDR terceirizado?**
-É a prospecção ativa (outbound) feita por uma equipe externa especializada, seguindo ICP, cadência e script definidos, em vez de montar essa função dentro de casa.
+**Como estruturar uma área comercial?**
+Defina ICP e persona, monte a lista, crie o pitch e a cadência, separe os papéis (quem prospecta, quem qualifica e quem fecha), treine o time e acompanhe poucos indicadores todo dia. É o trabalho de estruturação e desenvolvimento comercial da PO2.
 
-**Qual a diferença entre SDR interno e terceirizado?**
-SDR interno é contratado e gerenciado pela própria empresa, com curva de aprendizado e custo fixo. SDR terceirizado já vem com processo, ferramentas e gestão prontos.
-
-**O que é SDR as a Service?**
-Modelo onde a qualificação de leads roda como um serviço contínuo - estrutura, tecnologia e indicadores prontos - cobrado de forma recorrente, em vez de um projeto pontual.
+**A PO2 terceiriza o time comercial?**
+O foco da PO2 é estruturar e desenvolver o comercial do cliente, para que o time respire sozinho. Para empresas que ainda não têm time, a PO2 também pode executar a prospecção enquanto o processo é implementado.
 
 **Para que tamanho de empresa a PO2 é indicada?**
 Empresas B2B que já vendem, mas dependem de esforço individual para gerar oportunidade - de times de 1 vendedor a operações com múltiplos BDR, SDR e closers.
@@ -85,7 +82,7 @@ Empresas B2B que já vendem, mas dependem de esforço individual para gerar opor
 Depende da maturidade da operação. A maioria dos clientes vê um fluxo mais previsível de oportunidades entre 60 e 90 dias de implementação do método.
 
 **A PO2 garante resultado de vendas?**
-Não promete número de vendas - isso depende de fatores fora do controle da consultoria, como produto, preço e mercado. O que garante é a estruturação do método. Na Mentoria, há garantia de 7 dias.
+Não promete número de vendas - isso depende de fatores fora do controle da assessoria, como produto, preço e mercado. O que garante é a estruturação do método. Na Mentoria, há garantia de 7 dias.
 
 **A PO2 atende empresas de todo o Brasil?**
 Sim. Sediada em Porto Alegre (RS), atende empresas B2B de qualquer estado - a operação roda remota, por telefone, e-mail, LinkedIn e WhatsApp.

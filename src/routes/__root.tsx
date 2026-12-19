@@ -98,7 +98,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "Prospecção B2B terceirizada: SDR terceirizado, BDR terceirizado e SDR as a Service com método, inteligência e previsibilidade.",
+          "Assessoria comercial B2B: estruturação e desenvolvimento comercial, da montagem de lista e do pitch ao fechamento, com método, oxigênio e pulso.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image:width", content: "1200" },
@@ -111,7 +111,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "twitter:description",
         content:
-          "Prospecção B2B terceirizada: SDR terceirizado, BDR terceirizado e SDR as a Service com método, inteligência e previsibilidade.",
+          "Assessoria comercial B2B: estruturação e desenvolvimento comercial, da montagem de lista e do pitch ao fechamento, com método, oxigênio e pulso.",
       },
       {
         property: "og:image",
@@ -141,7 +141,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           logo: "https://pulsepo2.com/icon-512.png",
           image: "https://pulsepo2.com/og-po2.png",
           description:
-            "Assessoria comercial B2B e prospecção terceirizada: montagem de lista, refinamento de pitch, SDR terceirizado, BDR terceirizado e SDR as a Service - ICP, cadência multicanal, cold call consultiva e gestão de indicadores. Sediada em Porto Alegre, Rio Grande do Sul, atendendo todo o Brasil.",
+            "Assessoria comercial B2B focada em estruturação e desenvolvimento comercial: montagem de lista, refinamento de pitch, processo comercial, ICP, cadência, treinamento de time e gestão de indicadores. Sediada em Porto Alegre, Rio Grande do Sul, atendendo todo o Brasil.",
           url: "https://pulsepo2.com/",
           telephone: `+55${PO2_PHONE_DISPLAY.replace(/[^\d]/g, "")}`,
           email: PO2_EMAIL,
@@ -189,26 +189,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           knowsAbout: [
             "Assessoria comercial",
             "Assessoria comercial B2B",
+            "Desenvolvimento comercial",
+            "Estruturação comercial",
+            "Estruturação de time comercial",
             "Montagem de lista de prospecção",
             "Pitch de vendas",
-            "Estruturação comercial",
-            "Assessoria de prospecção B2B",
-            "Prospecção B2B terceirizada",
-            "SDR terceirizado",
-            "BDR terceirizado",
-            "SDR as a Service",
-            "BPO comercial",
-            "Outbound B2B",
-            "Pré-vendas terceirizadas",
-            "Geração de reuniões qualificadas",
-            "Consultoria de vendas",
-            "Mentoria de prospecção",
-            "Estruturação de time comercial",
+            "Processo comercial",
+            "Playbook de vendas",
+            "Treinamento de vendas",
+            "Mentoria comercial",
+            "Prospecção B2B",
+            "Qualificação de leads",
+            "Gestão de indicadores comerciais",
             "BDR",
             "SDR",
-            "Inside Sales",
-            "Outbound",
-            "Inbound",
+            "Closer",
           ],
           sameAs: [PO2_LINKEDIN_URL, PO2_INSTAGRAM_URL],
           makesOffer: [
@@ -216,39 +211,45 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Prospecção B2B terceirizada",
-                description:
-                  "Estruturação e/ou execução de operação de prospecção outbound B2B - ICP, cadência multicanal, cold call, e-mail e LinkedIn.",
-                url: "https://pulsepo2.com/bdr",
+                name: "Assessoria comercial B2B",
+                description: "Estruturação e desenvolvimento da operação comercial de ponta a ponta, com rotina, metas e indicadores.",
+                url: "https://pulsepo2.com/solucoes",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "BDR terceirizado",
-                description:
-                  "Execução terceirizada de prospecção ativa (BDR/outbound) com método, cadência e gestão de indicadores.",
-                url: "https://pulsepo2.com/bdr",
+                name: "Montagem de lista de prospecção",
+                description: "Definição de ICP e persona e montagem de lista segmentada e validada com os decisores certos.",
+                url: "https://pulsepo2.com/solucoes",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "SDR terceirizado / SDR as a Service",
-                description:
-                  "Qualificação inbound terceirizada - lead scoring, SLA de resposta e funil MQL/PQL/SAL/SQL.",
-                url: "https://pulsepo2.com/sdr",
+                name: "Refinamento de pitch",
+                description: "Abordagem, script e quebra de objeções testados com o time.",
+                url: "https://pulsepo2.com/solucoes",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Inside Sales terceirizado",
-                description: "Condução de oportunidades e reuniões qualificadas até o fechamento.",
-                url: "https://pulsepo2.com/inside-sales",
+                name: "Desenvolvimento de time comercial",
+                description: "Treinamento e mentoria de BDRs, SDRs e closers no método PO2.",
+                url: "https://pulsepo2.com/mentoria",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "PO2 Pulse",
+                description: "CRM de prospecção com funil, WhatsApp com SDR de IA, discador e cadências.",
+                url: "https://pulsepo2.com/pulse",
               },
             },
           ],
